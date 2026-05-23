@@ -63,7 +63,7 @@ class ThemeController extends ChangeNotifier {
         elevation: 0,
         foregroundColor: Colors.white,
       ),
-      cardTheme: const CardTheme(
+      cardTheme: const CardThemeData(
         color: UGrowColors.panel,
         elevation: 0,
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.zero),
